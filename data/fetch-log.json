@@ -1,5 +1,10 @@
 [
   {
+    "ts": "2026-12-01T03:26:34.975Z",
+    "success": false,
+    "error": "Request failed with status code 500"
+  },
+  {
     "ts": "2026-12-01T02:58:15.916Z",
     "success": false,
     "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
@@ -544,12 +549,6 @@
   },
   {
     "ts": "2026-10-27T18:29:19.820Z",
-    "success": true,
-    "date": "27-Oct-2026",
-    "action": "skipped"
-  },
-  {
-    "ts": "2026-10-27T18:09:33.495Z",
     "success": true,
     "date": "27-Oct-2026",
     "action": "skipped"
