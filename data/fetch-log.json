@@ -1,5 +1,10 @@
 [
   {
+    "ts": "2026-12-02T11:30:29.521Z",
+    "success": false,
+    "error": "Request failed with status code 500"
+  },
+  {
     "ts": "2026-12-02T11:08:10.635Z",
     "success": false,
     "error": "Request failed with status code 500"
@@ -540,12 +545,6 @@
   },
   {
     "ts": "2026-10-28T18:26:07.600Z",
-    "success": true,
-    "date": "28-Oct-2026",
-    "action": "skipped"
-  },
-  {
-    "ts": "2026-10-28T16:40:15.424Z",
     "success": true,
     "date": "28-Oct-2026",
     "action": "skipped"
