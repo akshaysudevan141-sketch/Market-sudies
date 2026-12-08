@@ -1,9 +1,11 @@
 {
-  "_updated_at": "2026-12-05T01:19:14.314828+05:30",
-  "_total_valid": 2637,
-  "_total_invalid": 1,
+  "_updated_at": "2026-12-08T06:06:47.930327+05:30",
+  "_total_valid": 2636,
+  "_total_invalid": 3,
   "_invalid_list": [
-    "ELCIDIN"
+    "BAJAJNIV",
+    "ELCIDIN",
+    "MATANGI"
   ],
   "_index_keys": [
     "Nifty 50",
@@ -138,7 +140,7 @@
       "symbol": "AARNAV",
       "yf_symbol": "AARNAV.NS",
       "indices": [],
-      "ltp": 36.71
+      "ltp": 36.09
     },
     "AARON": {
       "symbol": "AARON",
@@ -264,7 +266,7 @@
       "symbol": "ABMKNO",
       "yf_symbol": "ABMKNO.NS",
       "indices": [],
-      "ltp": 147.68
+      "ltp": NaN
     },
     "ABREL": {
       "symbol": "ABREL",
@@ -312,7 +314,7 @@
       "symbol": "ACEVECTOR",
       "yf_symbol": "ACEVECTOR.NS",
       "indices": [],
-      "ltp": 18.85
+      "ltp": NaN
     },
     "ACGL": {
       "symbol": "ACGL",
@@ -558,7 +560,7 @@
       "symbol": "AGASTYAEN",
       "yf_symbol": "AGASTYAEN.NS",
       "indices": [],
-      "ltp": 40.0
+      "ltp": NaN
     },
     "AGI": {
       "symbol": "AGI",
@@ -1038,7 +1040,7 @@
       "symbol": "AONESTEELS",
       "yf_symbol": "AONESTEELS.NS",
       "indices": [],
-      "ltp": 538.2
+      "ltp": NaN
     },
     "APARINDS": {
       "symbol": "APARINDS",
@@ -1152,7 +1154,7 @@
       "symbol": "ARCL",
       "yf_symbol": "ARCL.NS",
       "indices": [],
-      "ltp": 206.0
+      "ltp": NaN
     },
     "ARDEE": {
       "symbol": "ARDEE",
@@ -1260,7 +1262,7 @@
       "symbol": "ARTEMISMED",
       "yf_symbol": "ARTEMISMED.NS",
       "indices": [],
-      "ltp": 329.5
+      "ltp": 338.6
     },
     "ARTNIRMAN": {
       "symbol": "ARTNIRMAN",
@@ -1416,13 +1418,13 @@
       "symbol": "ASSAMENT",
       "yf_symbol": "ASSAMENT.NS",
       "indices": [],
-      "ltp": 772.9
+      "ltp": NaN
     },
     "ASTAR": {
       "symbol": "ASTAR",
       "yf_symbol": "ASTAR.NS",
       "indices": [],
-      "ltp": 647.9
+      "ltp": NaN
     },
     "ASTEC": {
       "symbol": "ASTEC",
@@ -2004,7 +2006,7 @@
       "symbol": "BCSSL",
       "yf_symbol": "BCSSL.NS",
       "indices": [],
-      "ltp": 81.95
+      "ltp": NaN
     },
     "BDL": {
       "symbol": "BDL",
@@ -2436,7 +2438,7 @@
       "symbol": "BONFIG",
       "yf_symbol": "BONFIG.NS",
       "indices": [],
-      "ltp": 797.6
+      "ltp": NaN
     },
     "BONLON": {
       "symbol": "BONLON",
@@ -2448,7 +2450,7 @@
       "symbol": "BONLON-RE",
       "yf_symbol": "BONLON-RE.NS",
       "indices": [],
-      "ltp": 0.79
+      "ltp": 0.64
     },
     "BORANA": {
       "symbol": "BORANA",
@@ -2978,6 +2980,12 @@
       "indices": [],
       "ltp": NaN
     },
+    "CLCIND": {
+      "symbol": "CLCIND",
+      "yf_symbol": "CLCIND.NS",
+      "indices": [],
+      "ltp": NaN
+    },
     "CLEAN": {
       "symbol": "CLEAN",
       "yf_symbol": "CLEAN.NS",
@@ -3270,7 +3278,7 @@
       "symbol": "CRYSTALCP",
       "yf_symbol": "CRYSTALCP.NS",
       "indices": [],
-      "ltp": 255.23
+      "ltp": 255.58
     },
     "CSBBANK": {
       "symbol": "CSBBANK",
@@ -3324,7 +3332,7 @@
       "symbol": "CURAA",
       "yf_symbol": "CURAA.NS",
       "indices": [],
-      "ltp": 61.52
+      "ltp": NaN
     },
     "CYBERMEDIA": {
       "symbol": "CYBERMEDIA",
@@ -3750,7 +3758,7 @@
       "symbol": "DISAQ",
       "yf_symbol": "DISAQ.NS",
       "indices": [],
-      "ltp": 10940.0
+      "ltp": 11121.0
     },
     "DISHTV": {
       "symbol": "DISHTV",
@@ -4116,7 +4124,7 @@
       "symbol": "ELEVATE",
       "yf_symbol": "ELEVATE.NS",
       "indices": [],
-      "ltp": 313.85
+      "ltp": NaN
     },
     "ELGIEQUIP": {
       "symbol": "ELGIEQUIP",
@@ -4710,7 +4718,7 @@
       "symbol": "FUSIONCX",
       "yf_symbol": "FUSIONCX.NS",
       "indices": [],
-      "ltp": 270.6
+      "ltp": NaN
     },
     "GABRIEL": {
       "symbol": "GABRIEL",
@@ -4914,7 +4922,7 @@
       "symbol": "GERMAN",
       "yf_symbol": "GERMAN.NS",
       "indices": [],
-      "ltp": 109.46
+      "ltp": NaN
     },
     "GESHIP": {
       "symbol": "GESHIP",
@@ -5484,7 +5492,7 @@
       "symbol": "GUJRAFFIA",
       "yf_symbol": "GUJRAFFIA.NS",
       "indices": [],
-      "ltp": 39.11
+      "ltp": 40.41
     },
     "GUJTHEM": {
       "symbol": "GUJTHEM",
@@ -6312,7 +6320,7 @@
       "symbol": "IMPEXFERRO",
       "yf_symbol": "IMPEXFERRO.NS",
       "indices": [],
-      "ltp": 5.35
+      "ltp": NaN
     },
     "INA": {
       "symbol": "INA",
@@ -7032,7 +7040,7 @@
       "symbol": "JKSHAH",
       "yf_symbol": "JKSHAH.NS",
       "indices": [],
-      "ltp": 189.6
+      "ltp": 179.78
     },
     "JKTYRE": {
       "symbol": "JKTYRE",
@@ -8388,7 +8396,7 @@
       "symbol": "MAHACOAL",
       "yf_symbol": "MAHACOAL.NS",
       "indices": [],
-      "ltp": 135.1
+      "ltp": 136.04
     },
     "MAHAPEXLTD": {
       "symbol": "MAHAPEXLTD",
@@ -8423,12 +8431,6 @@
     "MAHLOG": {
       "symbol": "MAHLOG",
       "yf_symbol": "MAHLOG.NS",
-      "indices": [],
-      "ltp": NaN
-    },
-    "MAHSCOOTER": {
-      "symbol": "MAHSCOOTER",
-      "yf_symbol": "MAHSCOOTER.NS",
       "indices": [],
       "ltp": NaN
     },
@@ -9564,7 +9566,7 @@
       "symbol": "NEAGI",
       "yf_symbol": "NEAGI.NS",
       "indices": [],
-      "ltp": 3465.0
+      "ltp": NaN
     },
     "NECCLTD": {
       "symbol": "NECCLTD",
@@ -9804,7 +9806,7 @@
       "symbol": "NITYAS",
       "yf_symbol": "NITYAS.NS",
       "indices": [],
-      "ltp": 62.95
+      "ltp": NaN
     },
     "NIVABUPA": {
       "symbol": "NIVABUPA",
@@ -10158,7 +10160,7 @@
       "symbol": "ORIENTCABL",
       "yf_symbol": "ORIENTCABL.NS",
       "indices": [],
-      "ltp": 354.25
+      "ltp": NaN
     },
     "ORIENTCEM": {
       "symbol": "ORIENTCEM",
@@ -11228,6 +11230,12 @@
       "indices": [],
       "ltp": NaN
     },
+    "RAJCC": {
+      "symbol": "RAJCC",
+      "yf_symbol": "RAJCC.NS",
+      "indices": [],
+      "ltp": 38.69
+    },
     "RAJESHEXPO": {
       "symbol": "RAJESHEXPO",
       "yf_symbol": "RAJESHEXPO.NS",
@@ -11669,12 +11677,6 @@
     "ROLLT": {
       "symbol": "ROLLT",
       "yf_symbol": "ROLLT.NS",
-      "indices": [],
-      "ltp": NaN
-    },
-    "ROML": {
-      "symbol": "ROML",
-      "yf_symbol": "ROML.NS",
       "indices": [],
       "ltp": NaN
     },
@@ -12204,7 +12206,7 @@
       "symbol": "SAYAJIHOTL",
       "yf_symbol": "SAYAJIHOTL.NS",
       "indices": [],
-      "ltp": 302.0
+      "ltp": NaN
     },
     "SAYAJIIND": {
       "symbol": "SAYAJIIND",
@@ -12420,7 +12422,7 @@
       "symbol": "SFCTECH",
       "yf_symbol": "SFCTECH.NS",
       "indices": [],
-      "ltp": 459.55
+      "ltp": NaN
     },
     "SFL": {
       "symbol": "SFL",
@@ -12918,7 +12920,7 @@
       "symbol": "SINGERIND",
       "yf_symbol": "SINGERIND.NS",
       "indices": [],
-      "ltp": 86.57
+      "ltp": 86.4
     },
     "SINTERCOM": {
       "symbol": "SINTERCOM",
@@ -13022,12 +13024,6 @@
       "indices": [],
       "ltp": NaN
     },
-    "SMLMAH-RE": {
-      "symbol": "SMLMAH-RE",
-      "yf_symbol": "SMLMAH-RE.NS",
-      "indices": [],
-      "ltp": 866.6
-    },
     "SMLT": {
       "symbol": "SMLT",
       "yf_symbol": "SMLT.NS",
@@ -13044,7 +13040,7 @@
       "symbol": "SMT",
       "yf_symbol": "SMT.NS",
       "indices": [],
-      "ltp": 514.95
+      "ltp": NaN
     },
     "SNOWMAN": {
       "symbol": "SNOWMAN",
@@ -13302,7 +13298,7 @@
       "symbol": "SSRETAIL",
       "yf_symbol": "SSRETAIL.NS",
       "indices": [],
-      "ltp": 654.5
+      "ltp": NaN
     },
     "SSWL": {
       "symbol": "SSWL",
@@ -13800,7 +13796,7 @@
       "symbol": "SWASTIKAIN",
       "yf_symbol": "SWASTIKAIN.NS",
       "indices": [],
-      "ltp": 188.94
+      "ltp": NaN
     },
     "SWELECTES": {
       "symbol": "SWELECTES",
@@ -14028,7 +14024,7 @@
       "symbol": "TCC",
       "yf_symbol": "TCC.NS",
       "indices": [],
-      "ltp": 36.2
+      "ltp": 35.34
     },
     "TCI": {
       "symbol": "TCI",
@@ -14418,7 +14414,7 @@
       "symbol": "TONBO",
       "yf_symbol": "TONBO.NS",
       "indices": [],
-      "ltp": 1516.3
+      "ltp": NaN
     },
     "TORNTPHARM": {
       "symbol": "TORNTPHARM",
@@ -14562,7 +14558,7 @@
       "symbol": "TRIVENIPT",
       "yf_symbol": "TRIVENIPT.NS",
       "indices": [],
-      "ltp": 529.8
+      "ltp": NaN
     },
     "TRU": {
       "symbol": "TRU",
@@ -15012,7 +15008,7 @@
       "symbol": "VASUPRADA",
       "yf_symbol": "VASUPRADA.NS",
       "indices": [],
-      "ltp": 96.05
+      "ltp": NaN
     },
     "VASWANI": {
       "symbol": "VASWANI",
@@ -15384,7 +15380,7 @@
       "symbol": "VNL",
       "yf_symbol": "VNL.NS",
       "indices": [],
-      "ltp": 118.89
+      "ltp": NaN
     },
     "VOEPL": {
       "symbol": "VOEPL",
@@ -15804,7 +15800,7 @@
       "symbol": "ZETWERK",
       "yf_symbol": "ZETWERK.NS",
       "indices": [],
-      "ltp": 201.55
+      "ltp": NaN
     },
     "ZFCVINDIA": {
       "symbol": "ZFCVINDIA",
@@ -15828,7 +15824,7 @@
       "symbol": "ZODIAC",
       "yf_symbol": "ZODIAC.NS",
       "indices": [],
-      "ltp": 193.42
+      "ltp": 191.33
     },
     "ZODIACLOTH": {
       "symbol": "ZODIACLOTH",
