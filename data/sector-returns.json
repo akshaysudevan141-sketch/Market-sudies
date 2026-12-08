@@ -1,5 +1,5 @@
 {
-  "_updated_at": "2026-12-07T23:54:10.741162+00:00",
+  "_updated_at": "2026-12-08T02:30:32.986577+00:00",
   "_source": "NSE allIndices (1D/1M/1Y) + niftyindices (1W=7d calendar, 3M=3mo calendar)",
   "_note": "Calendar lookbacks match NSE index tracker exactly",
   "sectors": [
@@ -34,7 +34,7 @@
     {
       "name": "Commodities",
       "source": "NSE allIndices + niftyindices",
-      "last": 9371.95,
+      "last": 9372.0,
       "lastDate": "07-Dec-2026",
       "r1d": 1.07,
       "r1w": null,
@@ -48,7 +48,7 @@
     {
       "name": "Cons Durables",
       "source": "NSE allIndices + niftyindices",
-      "last": 38323.45,
+      "last": 38323.95,
       "lastDate": "07-Dec-2026",
       "r1d": 1.59,
       "r1w": null,
@@ -76,7 +76,7 @@
     {
       "name": "Defence",
       "source": "NSE allIndices + niftyindices",
-      "last": 9672.6,
+      "last": 9672.15,
       "lastDate": "07-Dec-2026",
       "r1d": -0.03,
       "r1w": null,
@@ -90,13 +90,13 @@
     {
       "name": "Energy",
       "source": "NSE allIndices + niftyindices",
-      "last": 37127.65,
+      "last": 37127.95,
       "lastDate": "07-Dec-2026",
       "r1d": 0.27,
       "r1w": null,
       "r1m": 0.71,
       "r3m": null,
-      "r1y": 6.16,
+      "r1y": 6.17,
       "rsRank": 18,
       "rrg": "Lagging",
       "signal": "EXIT"
@@ -132,11 +132,11 @@
     {
       "name": "Healthcare",
       "source": "NSE allIndices + niftyindices",
-      "last": 18479.65,
+      "last": 18479.05,
       "lastDate": "07-Dec-2026",
       "r1d": 1.33,
       "r1w": null,
-      "r1m": 9.15,
+      "r1m": 9.14,
       "r3m": null,
       "r1y": 24.39,
       "rsRank": 2,
@@ -174,13 +174,13 @@
     {
       "name": "Media",
       "source": "NSE allIndices + niftyindices",
-      "last": 1692.75,
+      "last": 1695.6,
       "lastDate": "07-Dec-2026",
       "r1d": 0.0,
       "r1w": null,
-      "r1m": 1.33,
+      "r1m": 1.5,
       "r3m": null,
-      "r1y": 18.0,
+      "r1y": 18.2,
       "rsRank": 14,
       "rrg": "Weakening",
       "signal": "REDUCE"
@@ -188,13 +188,13 @@
     {
       "name": "Metal",
       "source": "NSE allIndices + niftyindices",
-      "last": 11975.55,
+      "last": 11977.4,
       "lastDate": "07-Dec-2026",
       "r1d": 1.48,
       "r1w": null,
-      "r1m": -5.54,
+      "r1m": -5.53,
       "r3m": null,
-      "r1y": 15.81,
+      "r1y": 15.83,
       "rsRank": 22,
       "rrg": "Lagging",
       "signal": "EXIT"
@@ -202,7 +202,7 @@
     {
       "name": "OilGas",
       "source": "NSE allIndices + niftyindices",
-      "last": 11363.7,
+      "last": 11363.5,
       "lastDate": "07-Dec-2026",
       "r1d": 0.43,
       "r1w": null,
@@ -216,13 +216,13 @@
     {
       "name": "Pharma",
       "source": "NSE allIndices + niftyindices",
-      "last": 30337.15,
+      "last": 30338.6,
       "lastDate": "07-Dec-2026",
       "r1d": 1.66,
       "r1w": null,
       "r1m": 8.58,
       "r3m": null,
-      "r1y": 32.2,
+      "r1y": 32.21,
       "rsRank": 4,
       "rrg": "Leading",
       "signal": "OVERWEIGHT"
@@ -244,7 +244,7 @@
     {
       "name": "PSUBank",
       "source": "NSE allIndices + niftyindices",
-      "last": 9700.65,
+      "last": 9701.05,
       "lastDate": "07-Dec-2026",
       "r1d": 1.08,
       "r1w": null,
@@ -272,13 +272,13 @@
     {
       "name": "Realty",
       "source": "NSE allIndices + niftyindices",
-      "last": 935.4,
+      "last": 935.0,
       "lastDate": "07-Dec-2026",
       "r1d": -2.04,
       "r1w": null,
-      "r1m": 4.32,
+      "r1m": 4.27,
       "r3m": null,
-      "r1y": 4.73,
+      "r1y": 4.69,
       "rsRank": 11,
       "rrg": "Neutral",
       "signal": "HOLD"
