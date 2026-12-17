@@ -1,9 +1,9 @@
 {
-  "_updated_at": "2026-12-17T16:57:19.513401+05:30",
+  "_updated_at": "2026-12-17T17:24:24.127048+05:30",
   "_market": {
     "open": false,
     "status": "\ud83d\udd34 Market Closed",
-    "time": "16:32 IST"
+    "time": "16:59 IST"
   },
   "_total_stocks": 2650,
   "_timeframes": [
@@ -130366,7 +130366,7 @@
         "vol_ratio": 1.0,
         "rsi": 65.98,
         "macd": {
-          "macd": 117.6457,
+          "macd": 117.6456,
           "signal": 80.0827,
           "histogram": 37.5629
         },
@@ -137574,7 +137574,7 @@
         "vol_ratio": 1.01,
         "rsi": 40.05,
         "macd": {
-          "macd": -205.7944,
+          "macd": -205.7945,
           "signal": -221.3588,
           "histogram": 15.5643
         },
@@ -139483,7 +139483,7 @@
         "rsi": 59.71,
         "macd": {
           "macd": 4.4445,
-          "signal": -39.7582,
+          "signal": -39.7581,
           "histogram": 44.2027
         },
         "ema_trend": {
@@ -141372,7 +141372,7 @@
           "value": 2024.18
         },
         "support": 2319.73,
-        "resistance": 2468.1,
+        "resistance": 2468.09,
         "breakout": {
           "type": null,
           "strength": 0
@@ -143671,7 +143671,7 @@
         "rsi": 58.06,
         "macd": {
           "macd": 122.5783,
-          "signal": 177.982,
+          "signal": 177.9821,
           "histogram": -55.4038
         },
         "ema_trend": {
@@ -148310,7 +148310,7 @@
         "rsi": 54.22,
         "macd": {
           "macd": 51.4647,
-          "signal": 12.6188,
+          "signal": 12.6189,
           "histogram": 38.8458
         },
         "ema_trend": {
@@ -153865,7 +153865,7 @@
         "rsi": 46.49,
         "macd": {
           "macd": 7.3873,
-          "signal": 17.6576,
+          "signal": 17.6577,
           "histogram": -10.2704
         },
         "ema_trend": {
@@ -195581,7 +195581,7 @@
         "vol_ratio": 0.39,
         "rsi": 29.74,
         "macd": {
-          "macd": -602.8551,
+          "macd": -602.8552,
           "signal": -701.5359,
           "histogram": 98.6808
         },
@@ -206456,7 +206456,7 @@
         "rsi": 47.44,
         "macd": {
           "macd": -24.7936,
-          "signal": -46.4968,
+          "signal": -46.4969,
           "histogram": 21.7032
         },
         "ema_trend": {
@@ -230894,7 +230894,7 @@
         "vol_ratio": 0.24,
         "rsi": 41.22,
         "macd": {
-          "macd": -11.9965,
+          "macd": -11.9964,
           "signal": 3.3707,
           "histogram": -15.3672
         },
