@@ -1,5 +1,10 @@
 [
   {
+    "ts": "2026-12-17T09:32:40.532Z",
+    "success": false,
+    "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
+  },
+  {
     "ts": "2026-12-16T21:30:26.676Z",
     "success": false,
     "error": "timeout of 25000ms exceeded"
@@ -501,11 +506,5 @@
     "success": true,
     "date": "11-Nov-2026",
     "action": "skipped"
-  },
-  {
-    "ts": "2026-11-11T17:54:44.269Z",
-    "success": true,
-    "date": "11-Nov-2026",
-    "action": "updated"
   }
 ]
