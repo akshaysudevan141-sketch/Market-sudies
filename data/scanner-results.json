@@ -1,9 +1,9 @@
 {
-  "_updated_at": "2026-12-22T16:42:05.369876+05:30",
+  "_updated_at": "2026-12-22T17:06:40.351421+05:30",
   "_market": {
     "open": false,
     "status": "\ud83d\udd34 Market Closed",
-    "time": "16:16 IST"
+    "time": "16:43 IST"
   },
   "_total_stocks": 2664,
   "_timeframes": [
@@ -147127,7 +147127,7 @@
         "rsi": 47.54,
         "macd": {
           "macd": -30.5322,
-          "signal": -43.6797,
+          "signal": -43.6796,
           "histogram": 13.1474
         },
         "ema_trend": {
@@ -162406,7 +162406,7 @@
         "rsi": 38.77,
         "macd": {
           "macd": -61.8647,
-          "signal": -69.1017,
+          "signal": -69.1018,
           "histogram": 7.2371
         },
         "ema_trend": {
@@ -204932,7 +204932,7 @@
         "vol_ratio": 0.27,
         "rsi": 33.22,
         "macd": {
-          "macd": -1796.6735,
+          "macd": -1796.6736,
           "signal": -1282.2379,
           "histogram": -514.4356
         },
@@ -211403,7 +211403,7 @@
         "rsi": 42.48,
         "macd": {
           "macd": -8.8148,
-          "signal": -4.0085,
+          "signal": -4.0084,
           "histogram": -4.8064
         },
         "ema_trend": {
