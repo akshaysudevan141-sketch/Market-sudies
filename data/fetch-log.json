@@ -1,5 +1,10 @@
 [
   {
+    "ts": "2026-12-23T19:16:09.032Z",
+    "success": false,
+    "error": "Request failed with status code 522"
+  },
+  {
     "ts": "2026-12-23T17:25:41.444Z",
     "success": false,
     "error": "Request failed with status code 522"
@@ -491,11 +496,6 @@
   },
   {
     "ts": "2026-11-19T19:02:25.769Z",
-    "success": false,
-    "error": "Request failed with status code 522"
-  },
-  {
-    "ts": "2026-11-19T11:25:45.436Z",
     "success": false,
     "error": "Request failed with status code 522"
   }
