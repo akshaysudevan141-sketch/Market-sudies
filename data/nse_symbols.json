@@ -1,5 +1,5 @@
 {
-  "_updated_at": "2026-12-24T23:18:24.805344+05:30",
+  "_updated_at": "2026-12-25T23:13:40.040471+05:30",
   "_total_valid": 2659,
   "_total_invalid": 1,
   "_invalid_list": [
@@ -258,7 +258,7 @@
       "symbol": "ABMINTLLTD",
       "yf_symbol": "ABMINTLLTD.NS",
       "indices": [],
-      "ltp": 40.19
+      "ltp": 41.0
     },
     "ABMKNO": {
       "symbol": "ABMKNO",
@@ -396,7 +396,7 @@
       "symbol": "ADL",
       "yf_symbol": "ADL.NS",
       "indices": [],
-      "ltp": 69.0
+      "ltp": 70.4
     },
     "ADOR": {
       "symbol": "ADOR",
@@ -7974,7 +7974,7 @@
       "symbol": "LADDERUP",
       "yf_symbol": "LADDERUP.NS",
       "indices": [],
-      "ltp": 43.78
+      "ltp": 44.0
     },
     "LAGNAM": {
       "symbol": "LAGNAM",
@@ -10302,7 +10302,7 @@
       "symbol": "ORTEL",
       "yf_symbol": "ORTEL.NS",
       "indices": [],
-      "ltp": 1.45
+      "ltp": 1.47
     },
     "ORTINGLOBE": {
       "symbol": "ORTINGLOBE",
