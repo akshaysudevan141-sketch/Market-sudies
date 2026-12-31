@@ -1,5 +1,10 @@
 [
   {
+    "ts": "2026-12-31T17:58:39.708Z",
+    "success": false,
+    "error": "timeout of 25000ms exceeded"
+  },
+  {
     "ts": "2026-12-31T10:30:54.768Z",
     "success": false,
     "error": "Request failed with status code 522"
@@ -493,10 +498,5 @@
     "ts": "2026-11-27T21:46:43.209Z",
     "success": false,
     "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
-  },
-  {
-    "ts": "2026-11-27T21:35:04.092Z",
-    "success": false,
-    "error": "Request failed with status code 522"
   }
 ]
