@@ -1,5 +1,10 @@
 [
   {
+    "ts": "2027-01-01T10:54:29.144Z",
+    "success": false,
+    "error": "Request failed with status code 522"
+  },
+  {
     "ts": "2026-12-31T20:21:49.679Z",
     "success": false,
     "error": "Request failed with status code 522"
@@ -493,10 +498,5 @@
     "ts": "2026-12-01T03:26:34.975Z",
     "success": false,
     "error": "Request failed with status code 500"
-  },
-  {
-    "ts": "2026-12-01T02:58:15.916Z",
-    "success": false,
-    "error": "Unexpected token '<', \"<HTML><HEA\"... is not valid JSON"
   }
 ]
